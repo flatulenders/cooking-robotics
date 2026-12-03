@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Robotics</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="assets/images/logo.png" class="logo" alt="">
+        <h1 class="empresaName">Cooking Robotics</h1>
+    </header>
+
+    <main>
+        <div class="catalogo-vista" id="inicio">
+            <section class="productos panel" aria-labelledby="titulo-productos">
+                <h2 id="titulo-productos">Productos</h2>
+                <article class="ficha">
+                    <h3>Ilujon</h3>
+                    <p class="producto-descripcion">Se trata de una maquinaria que, cuando necesitás abrir un cajón, lo ilumina para ayudarte a ver.</p>
+                    <img class="producto-imagen" src="assets/images/ilujon.webp" width="1536" height="856"
+                         alt="Cajón abierto de una mesa de luz con el interior iluminado">
+
+                    <a class="boton-comprar" href="#ilujon" id="comprar-catalogo">Comprar</a>
+
+                    <div class="demostracion" data-demostracion data-abierto="false" hidden>
+                        <h4>Demostración interactiva</h4>
+                        <div class="esquema">
+                            <div class="mueble">
+                                <div class="cajon" aria-hidden="true">
+                                    <div class="interior"></div>
+                                    <div class="frente"></div>
+                                </div>
+                                <span class="luz" aria-hidden="true"></span>
+                                <button class="pulsador" type="button" data-pulsador
+                                        aria-label="Pulsador del cajón" aria-pressed="false"></button>
+                            </div>
+                        </div>
+                        <p class="estado" data-estado role="status">Cajón cerrado · LED apagado</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="descripcion panel" aria-labelledby="titulo-nosotros">
+                <h2 id="titulo-nosotros">Sobre nosotros</h2>
+                <div class="bloque">
+                    <h3>La empresa</h3>
+                    <h4>Nuestros productos</h4>
+                    <p>Los productos están hechos para reconfortalos a ustedes, los compradores, con esas necesidades que parece no haber solución alguna para ello, y estos mismos productos están muy bien diseñados para que no surjan molestias.</p>
+                </div>
+                <div class="bloque">
+                    <h3>Organización</h3>
+                    <p>Nuestra organización se divide en programadores los cuales se encargan de programar nuestros productos para que estén en funcionamiento, tambien tenemos a los de Marketing que lo que se encargan estos muchachos es en promocionar nuestros lujosos e innovadores productos y por último tenemos al jefe que mantienen en control y organización de los 2 primeros.</p>
+                    <dl class="equipo">
+                        <div><dt>Tomás B.</dt><dd>Líder</dd></div>
+                        <div><dt>Benjamín G.</dt><dd>Técnico 1</dd></div>
+                        <div><dt>Thiago G.</dt><dd>Marketing</dd></div>
+                        <div><dt>Juliana H.</dt><dd>Contabilidad</dd></div>
+                        <div><dt>Thiago Q.</dt><dd>Técnico 2</dd></div>
+                        <div><dt>Andrés R.</dt><dd>Desarrollador web</dd></div>
+                    </dl>
+                </div>
+                <div class="bloque">
+                    <h3>Envíos</h3>
+                    <p>Nuestro proceso de envío es simple, trata de que usted ordene el producto que quiere y al llegarnos la notificación nosotros lo empaquetaremos y lo llevaremos a su casa.</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="detalle" id="ilujon" aria-labelledby="titulo-ilujon" hidden>
+            <div class="detalle-contenido">
+                <a class="volver" href="#inicio">← Volver al catálogo</a>
+                <div class="detalle-ficha">
+                    <img class="detalle-imagen" src="assets/images/ilujon.webp" width="1536" height="856"
+                         alt="Cajón abierto de una mesa de luz con el interior iluminado">
+                    <div class="detalle-informacion">
+                        <h2 id="titulo-ilujon" tabindex="-1">Ilujon</h2>
+                        <p class="producto-descripcion">Se trata de una maquinaria que, cuando necesitás abrir un cajón, lo ilumina para ayudarte a ver.</p>
+
+                        <h3>Cómo funciona</h3>
+                        <dl class="detalle-funciones">
+                            <div>
+                                <dt>Iluminación automática</dt>
+                                <dd>Un LED ilumina el interior cuando el cajón está abierto y se apaga al cerrarlo.</dd>
+                            </div>
+                            <div>
+                                <dt>Sensor ultrasónico</dt>
+                                <dd>Mide la distancia entre el fondo del cajón y la pared del mueble. Si la distancia aumenta, detecta que el cajón está abierto.</dd>
+                            </div>
+                            <div>
+                                <dt>Apertura y cierre con un pulsador</dt>
+                                <dd>Una pulsación abre el cajón si está cerrado o lo cierra si está abierto.</dd>
+                            </div>
+                        </dl>
+                        <button class="boton-comprar" id="comprar-producto" type="button"
+                                aria-controls="aviso-compra" aria-expanded="false">Comprar</button>
+                        <p class="aviso-compra" id="aviso-compra" role="status" hidden>Los pedidos de Ilujon todavía no están habilitados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
